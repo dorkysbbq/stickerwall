@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Internet's Sticker Wall — Dorky's BBQ</title>
+  <meta name="description" content="Send a sticker. It goes on the wall forever. Dorky's BBQ, Ashland KY." />
+  <meta property="og:title" content="The Internet's Sticker Wall — Dorky's BBQ" />
+  <meta property="og:description" content="Send a sticker. It goes on the wall forever." />
+  <!-- Optional: set an image for link previews -->
+  <!-- <meta property="og:image" content="https://yourdomain.com/sticker-wall.jpg" /> -->
+  <style>
+    :root{
+      --bg:#0b0b10; --card:#11111a; --text:#f5f5ff; --muted:#b9b9d6;
+      --accent:#7cf7c3; --accent2:#ff6bd6; --border:rgba(255,255,255,.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1100px 700px at 30% -10%, rgba(124,247,195,.15), transparent 60%),
+                  radial-gradient(900px 600px at 90% 0%, rgba(255,107,214,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:980px; margin:0 auto; padding:28px 18px 60px}
+    .hero{
+      border:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border-radius:18px;
+      padding:28px 22px;
+      position:relative;
+      overflow:hidden;
+    }
+    .badge{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:8px 12px; border-radius:999px; font-weight:700;
+      border:1px solid var(--border); background:rgba(255,255,255,.03);
+      color:var(--muted);
+    }
+    .dot{width:8px;height:8px;border-radius:999px;background:var(--accent); box-shadow:0 0 18px rgba(124,247,195,.75)}
+    h1{
+      margin:14px 0 6px;
+      font-size: clamp(34px, 5vw, 56px);
+      letter-spacing:-.02em;
+    }
+    .sub{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size: clamp(16px, 2vw, 20px);
+      max-width:70ch;
+    }
+    .rule{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+      margin-top:18px;
+    }
+    .card{
+      border:1px solid var(--border);
+      background:rgba(17,17,26,.65);
+      border-radius:16px;
+      padding:18px 16px;
+    }
+    .big-rule{
+      font-size: clamp(22px, 2.6vw, 30px);
+      font-weight:900;
+      letter-spacing:-.01em;
+      margin:0;
+    }
+    .big-rule span{color:var(--accent)}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+      margin-top:14px;
+    }
+    .col7{grid-column: span 7;}
+    .col5{grid-column: span 5;}
+    @media (max-width:860px){
+      .col7,.col5{grid-column: span 12;}
+    }
+    .addr{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+      font-size: 15px;
+      background: rgba(255,255,255,.03);
+      border:1px solid var(--border);
+      padding:12px 12px;
+      border-radius:12px;
+      overflow:auto;
+      white-space:nowrap;
+    }
+    .btnrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
+    button, .btn{
+      appearance:none; border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      color:var(--text);
+      padding:10px 12px; border-radius:12px;
+      font-weight:800; cursor:pointer;
+      text-decoration:none;
+    }
+    .btn.primary{
+      background: linear-gradient(90deg, rgba(124,247,195,.22), rgba(255,107,214,.18));
+      border-color: rgba(124,247,195,.35);
+    }
+    .btn:hover, button:hover{filter:brightness(1.08)}
+    .muted{color:var(--muted)}
+    h2{margin:0 0 8px; font-size:20px}
+    ul{margin:10px 0 0 18px; color:var(--muted)}
+    li{margin:6px 0}
+    .footer{
+      margin-top:22px; color:var(--muted); font-size:14px;
+      display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;
+    }
+    .mini{font-size:13px; color:var(--muted)}
+    .pill{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:6px 10px; border-radius:999px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.03);
+      color:var(--muted);
+      font-weight:700;
+      font-size:13px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge"><span class="dot"></span> LIVE PROJECT • THE INTERNET’S STICKER WALL</div>
+      <h1>Everything goes up.</h1>
+      <p class="sub">
+        We’re building a sticker wall at <strong>Dorky’s BBQ</strong> in Ashland, KY.
+        Send a sticker and we’ll put it on the wall <strong>forever</strong>.
+      </p>
+
+      <div class="rule">
+        <div class="card">
+          <p class="big-rule">Rule: <span>Send a sticker → It goes on the wall.</span></p>
+          <p class="muted" style="margin:10px 0 0;">
+            Any sticker. Any vibe. Bands, businesses, memes, cities, states, countries… everything goes up.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card col7">
+          <h2>Mailing Address</h2>
+          <div class="addr" id="addr">
+Dorky’s BBQ
+101 Jane Hill Road
+Ashland, KY 41101
+USA
+          </div>
+          <div class="btnrow">
+            <button class="btn primary" id="copyBtn" type="button">Copy address</button>
+            <a class="btn" id="mapsBtn" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+          <p class="mini" style="margin:10px 0 0;">
+            Tip: write a return address if you want us to shout you out properly.
+          </p>
+        </div>
+
+        <div class="card col5">
+          <h2>How it works</h2>
+          <ul>
+            <li>Mail one sticker (or a few).</li>
+            <li>We put it on the wall.</li>
+            <li>We post updates as they arrive.</li>
+          </ul>
+          <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:8px;">
+            <span class="pill">50 States?</span>
+            <span class="pill">Every Country?</span>
+            <span class="pill">Bands & Businesses</span>
+          </div>
+          <p class="mini" style="margin-top:12px;">
+            Want to help the project spread? Screenshot this page + share it.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:14px;">
+        <div class="card col12">
+          <h2>Updates</h2>
+          <p class="muted" style="margin:0;">
+            (Add your updates here. Example:)
+          </p>
+          <ul>
+            <li><strong>March 2026:</strong> The wall is started and accepting stickers.</li>
+            <li><strong>Next:</strong> First mailed sticker arrives → we post it.</li>
+          </ul>
+          <p class="mini" style="margin-top:10px;">
+            Social links (optional): Instagram / TikTok / Facebook
+          </p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div>© <span id="yr"></span> Dorky’s BBQ • Ashland, KY</div>
+        <div class="mini">Built for the internet. Made of stickers.</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Set year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Copy address
+    const addrText = `Dorky’s BBQ
+101 Jane Hill Road
+Ashland, KY 41101
+USA`;
+    document.getElementById('copyBtn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(addrText);
+        const btn = document.getElementById('copyBtn');
+        const prev = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => btn.textContent = prev, 1200);
+      } catch (e) {
+        alert("Couldn't auto-copy on this browser. You can manually copy the address box.");
+      }
+    });
+
+    // Maps link
+    const q = encodeURIComponent("101 Jane Hill Road, Ashland, KY 41101");
+    document.getElementById('mapsBtn').href = `https://www.google.com/maps/search/?api=1&query=${q}`;
+  </script>
+</body>
+</html>
